@@ -181,7 +181,7 @@ type Users\Administrator\Desktop\flag.txt
 **Flag:**
 
 ```text
-THM{S4U2S3lf_C0nstr41ned_D3l3g4t10n_2_DA}
+THM{[REDACTED]}
 ```
 
 ## 9. What I Learned
