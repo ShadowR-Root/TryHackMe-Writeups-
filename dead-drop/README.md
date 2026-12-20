@@ -91,7 +91,7 @@ Eventually, I recovered the password:
 
 **Username:** `svc-drop`
 
-**Password:** `dropsofjupiter`
+**Password:** `[REDACTED]`
 
 John can take a while, especially on slower hardware. I considered Hashcat as an alternative, but my laptop struggles with heavier workloads.
 
@@ -138,7 +138,7 @@ I searched for recognizable credential-related names, such as `username` and `pa
 Eventually, I discovered another set of credentials:
 
 - **Username:** `j.harris`
-- **Password:** `DropsOfJupiter2026!`
+- **Password:** `[REDACTED]`
 
 Unexpected discovery, but I'll take it! 😂
 
@@ -177,7 +177,7 @@ After researching the permission, I discovered that the `AddMember` relationship
 I used BloodyAD through ProxyChains to perform the group membership change.
 
 ```bash
-proxychains4 bloodyad --host 192.168.11.100 -d deaddrop.loc -u j.harris -p 'DropsOfJupiter2026!' add groupMember 'ITSupport-Admins' j.harris
+proxychains4 bloodyad --host 192.168.11.100 -d deaddrop.loc -u j.harris -p '[REDACTED]' add groupMember 'ITSupport-Admins' j.harris
 ```
 
 The command added `j.harris` to the `ITSupport-Admins` group.
@@ -189,7 +189,7 @@ And that was the final step of the attack chain!
 After completing the attack chain, I successfully obtained the room flag:
 
 ```text
-THM{d34d_dr0p_d0m41n_pwn3d}
+THM{d34d_dr0p[REDACTED]}
 ```
 
 I'm not revealing where the flag was located. You'll have to find that yourself! 😉
